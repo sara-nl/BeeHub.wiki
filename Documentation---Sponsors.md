@@ -9,3 +9,5 @@ A sponsor can be considered as somebody who pays for booking storage space and w
 ## Using sponsors
 
 In order to deposit files in BeeHub, a user must be at least sponsored by one sponsor. At this time, whenever you become a BeeHub user you are automatically assigned the sponsor _e-infra_. If you upload a file, then this file will automatically get sponsored by the only sponsor that you will have: _e-infra_.
+
+You can see your sponsors by clicking on the _Sponsors_ option on the main menu bar of the BeeHub web site (which will bring you to https://beehub.nl/system/sponsors/). The tab _My sponsors_ there will let you see which your sponsors are. You can use the other tabs to handle them.

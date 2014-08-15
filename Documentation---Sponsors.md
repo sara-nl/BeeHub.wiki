@@ -12,6 +12,7 @@ NOTE: Confusion between groups and sponsors
 Groups and sponsors are independent from each other. A group is a set of users. They can get, as a group, rights assigned on different resources (files and folders) in BeeHub. Coincidentally, in BeeHub they also get a _root_ folder with the same name as the group, where they can easily build their own cooperative space. But each file from each user in the group will have a sponsor, and this sponsor will be one of the file owner's sponsor. The file will then take out space from the sponsor's quota. 
 
 On the other hand, a sponsor is a decision maker. It chooses who to sponsor (so, in that sense, it constitutes a group of users) and therefore whose files it pays for. But it cannot get access rights assigned on resources or share resources itself.
+
 ---
 
 

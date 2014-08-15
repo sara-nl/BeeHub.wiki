@@ -2,15 +2,22 @@
 
 ## Introduction
 
-A sponsor in BeeHub is an entity that allocates a budget for its users. When a user places a file in BeeHub, the file must be placed in some storage space. The different sponsors provide their storage spaces and so can the users deposit their files in there.
+A **sponsor** in BeeHub is an entity that allocates a **budget** for its sponsored users. When a user places a file in BeeHub, the file must be placed in some storage space. The different sponsors provide their storage spaces to their users, and so can the users deposit their files in those storage places.
 
-A sponsor can be considered as somebody who pays for booking storage space and who allows his selected users (his sponsored users) to use that storage space.
+A sponsor can be considered as somebody who pays for storage space and who allows his selected users (his sponsored users) to use that booked storage space.
 
 ## Using sponsors
-
+### Users
 In order to deposit files in BeeHub, a user must be at least sponsored by one sponsor. At this time, whenever you become a BeeHub user you are automatically assigned the sponsor _e-infra_. If you upload a file, then this file will automatically get sponsored by the only sponsor that you will have: _e-infra_.
 
-You can see your sponsors by clicking on the _Sponsors_ option on the main menu bar of the BeeHub web site (which will bring you to https://beehub.nl/system/sponsors/). The tab _My sponsors_ there will let you see which your sponsors are. You can use the other tabs to handle them.
+You can **see your sponsors** by clicking on the _Sponsors_ option on the main menu bar of the BeeHub web site (which will bring you to https://beehub.nl/system/sponsors/). The tab _My sponsors_ there will let you see which your sponsors are. You can use the other tabs to handle them.
+
+### Files
+Every file in BeeHub is also sponsored by a sponsor. You can see which sponsor is sponsoring a file on the listing of the `Files` tab. The last column is labeled `Sponsor`.
+
+To change a file's sponsor, click on the name of the current file's sponsor, so that a dropdown list will appear with all the sponsors that you can choose from. When you click on a sponsor from that list, the file will effectively have the new sponsor. 
+
+Only the file owner can change a file's sponsor. You can only choose sponsors for a file that are actually sponsoring you.
 
 ## WebDAV and sponsors
 * You can see your **default sponsor** by querying for property `<ns:sponsor xmlns:ns="http://beehub.nl/"/>`. For example, with cURL:

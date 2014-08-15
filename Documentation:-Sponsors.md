@@ -41,4 +41,4 @@ Only the file owner can change a file's sponsor. You can only choose sponsors fo
   `curl -n -X PROPFIND --data '<D:propfind xmlns:D="DAV:"><D:prop><ns:sponsor-membership xmlns:ns="http://beehub.nl/"/></D:prop></D:propfind>' -L https://beehub.nl/system/users/john_doe`
 
 ## Becoming a sponsor
-When you become a sponsor, you get your own space and you get to decide who can use it. Currently, the way to request becoming a sponsor is by submitting a request via the form at https://e-infra.surfsara.nl.
+When you become a sponsor, you get your own storage quota and you get to decide who can use it. Currently, the way to become a sponsor is to submit a request via the form at https://e-infra.surfsara.nl.

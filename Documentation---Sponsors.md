@@ -10,7 +10,9 @@ A sponsor can be considered as somebody who pays for storage space and who allow
 ### Users
 In order to deposit files in BeeHub, a user must be at least sponsored by one sponsor. At this time, whenever you become a BeeHub user you are automatically assigned the sponsor _e-infra_. If you upload a file, then this file will automatically get sponsored by the only sponsor that you will have: _e-infra_.
 
-You can **see your sponsors** by clicking on the _Sponsors_ option on the main menu bar of the BeeHub web site (which will bring you to https://beehub.nl/system/sponsors/). The tab _My sponsors_ there will let you see which your sponsors are. You can use the other tabs to handle them.
+You can **see your sponsors** by clicking on the `Sponsors` option on the main menu bar of the BeeHub web site (which will bring you to https://beehub.nl/system/sponsors/). The tab `My sponsors` will let you see which your sponsors are. You can use the other tabs to handle them. 
+
+To request a sponsor to sponsor you, in the `Join` tab you must look for the sponsor you want to join (you can filter the list by typing in part of its name in the search box). Then, when you find it, click on the `Join` button for that sponsor. The sponsor administrators will receive a notification that you want them to allow you to be sponsored by them, and they can react by approving or rejecting your request. Whichever the outcome, you will get a notification back whenever they have done it.
 
 ### Files
 Every file in BeeHub is also sponsored by a sponsor. You can see which sponsor is sponsoring a file on the listing of the `Files` tab. The last column is labeled `Sponsor`.
@@ -27,3 +29,6 @@ Only the file owner can change a file's sponsor. You can only choose sponsors fo
 * You can **list all** your sponsors by querying for property `<ns:sponsor-membership xmlns:ns="http://beehub.nl/">`. For example, with cURL:
 
   `curl -n -X PROPFIND --data '<D:propfind xmlns:D="DAV:"><D:prop><ns:sponsor-membership xmlns:ns="http://beehub.nl/"/></D:prop></D:propfind>' -L https://beehub.nl/system/users/john_doe`
+
+## Becoming a sponsor
+When you become a sponsor, you get your own space and you get to decide who can use it. Currently, the way to request becoming a sponsor is by 

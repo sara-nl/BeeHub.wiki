@@ -20,7 +20,7 @@ On the other hand, a sponsor is a decision maker. It chooses who to sponsor (so,
 ### Users
 In order to deposit files in BeeHub, a user must be at least sponsored by one sponsor. At this time, whenever you become a BeeHub user you are automatically assigned the **default sponsor** _e-infra_. If you upload a file, then this file will automatically get sponsored by the only sponsor that you will have: _e-infra_.
 
-You can **see your sponsors** by clicking on the `Sponsors` option on the main menu bar of the BeeHub web site (which will bring you to https://beehub.nl/system/sponsors/). The tab `My sponsors` will let you see which your sponsors are. You can use the other tab, `Join`, to apply for more sponsors. 
+You can **see your sponsors** by clicking on the `Sponsors` option on the main menu bar of the BeeHub web site (which will bring you to https://beehub.nl/system/sponsors/). The tab `My sponsors` will let you see which your sponsors are. 
 
 To **request a sponsor** to sponsor you, in the `Join` tab you must look for the sponsor you want to join (you can filter the list by typing in part of its name in the search box). Then, when you find it, click on the `Join` button for that sponsor. The sponsor administrators will receive a notification that you want them to allow you to be sponsored by them, and they can react by approving or rejecting your request. Whichever the outcome, you will get a notification back whenever they have done it.
 

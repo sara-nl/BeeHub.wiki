@@ -44,7 +44,11 @@ Only the file owner can change a file's sponsor. You can only choose sponsors fo
 
 * You can see **a file's sponsor** by querying for property `<ns:sponsor xmlns:ns="http://beehub.nl/"/>`. For example, with cURL:
 
-  `curl -n -X PROPFIND --data '<D:propfind xmlns:D="DAV:"><D:prop><ns:sponsor xmlns:ns="http://beehub.nl/"/></D:prop></D:propfind>' -L https://beehub.nl/home/john_doe/file.txt``
+  `curl -n -X PROPFIND --data '<D:propfind xmlns:D="DAV:"><D:prop><ns:sponsor xmlns:ns="http://beehub.nl/"/></D:prop></D:propfind>' -L https://beehub.nl/home/john_doe/file.txt`
+
+* You can **change a file's sponsor** by setting up the value for property <ns:sponsor xmlns:ns="http://beehub.nl/"/>. For example, with cURL:
+
+  `curl -n -X PROPPATCH --data '<D:propertyupdate xmlns:D="DAV:"><D:set><D:prop><ns:sponsor xmlns:ns="http://beehub.nl/"><D:href>/system/sponsors/your_sponsor</D:href></ns:sponsor></D:prop></D:set></D:propertyupdate>' -L https://beehub.nl/home/john_doe/file.txt`
 
 ## Becoming a sponsor
 When you become a sponsor, you get your own storage quota and you get to decide who can use it. Currently, the way to become a sponsor is to submit a request via the form at https://e-infra.surfsara.nl.

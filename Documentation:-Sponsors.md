@@ -34,13 +34,17 @@ To change a file's sponsor, click on the name of the current file's sponsor, so 
 Only the file owner can change a file's sponsor. You can only choose sponsors for a file that are actually sponsoring you.
 
 ## WebDAV and sponsors
-* You can see your **default sponsor** by querying for property `<ns:sponsor xmlns:ns="http://beehub.nl/"/>`. For example, with cURL:
+* You can see **your default sponsor** by querying for property `<ns:sponsor xmlns:ns="http://beehub.nl/"/>`. For example, with cURL:
 
   `curl -n -X PROPFIND --data '<D:propfind xmlns:D="DAV:"><D:prop><ns:sponsor xmlns:ns="http://beehub.nl/"/></D:prop></D:propfind>' -L https://beehub.nl/system/users/john_doe``
 
-* You can **list all** your sponsors by querying for property `<ns:sponsor-membership xmlns:ns="http://beehub.nl/">`. For example, with cURL:
+* You can **list all your sponsors** by querying for property `<ns:sponsor-membership xmlns:ns="http://beehub.nl/">`. For example, with cURL:
 
   `curl -n -X PROPFIND --data '<D:propfind xmlns:D="DAV:"><D:prop><ns:sponsor-membership xmlns:ns="http://beehub.nl/"/></D:prop></D:propfind>' -L https://beehub.nl/system/users/john_doe`
+
+* You can see **a file's sponsor** by querying for property `<ns:sponsor xmlns:ns="http://beehub.nl/"/>`. For example, with cURL:
+
+  `curl -n -X PROPFIND --data '<D:propfind xmlns:D="DAV:"><D:prop><ns:sponsor xmlns:ns="http://beehub.nl/"/></D:prop></D:propfind>' -L https://beehub.nl/home/john_doe/file.txt``
 
 ## Becoming a sponsor
 When you become a sponsor, you get your own storage quota and you get to decide who can use it. Currently, the way to become a sponsor is to submit a request via the form at https://e-infra.surfsara.nl.

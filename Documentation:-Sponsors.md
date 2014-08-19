@@ -24,6 +24,8 @@ You can **see your sponsors** by clicking on the `Sponsors` option on the main m
 
 To **request a sponsor** to sponsor you, in the `Join` tab you must look for the sponsor you want to join (you can filter the list by typing in part of its name in the search box). Then, when you find it, click on the `Join` button for that sponsor. The sponsor administrators will receive a notification that you want them to allow you to be sponsored by them, and they can react by approving or rejecting your request. Whichever the outcome, you will get a notification back whenever they have done it.
 
+You can **change your default sponsor** by editing your _user_profile_. Click on the top-right corner of the screen on your user name, and on the drop-down menu choose `Profile`. On the tab `My profile` you can choose your `Default sponsor` out of the sponsors that are actually sponsoring you.
+
 ### Files
 Every file in BeeHub is also sponsored by a sponsor. You can see which sponsor is sponsoring a file on the listing of the `Files` tab. The last column is labeled `Sponsor`.
 

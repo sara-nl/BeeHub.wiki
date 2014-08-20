@@ -11,7 +11,7 @@ When the request needs to be handled by BeeHub, `/index.php`:
 1. it authenticates 
 1. upon success, begins to build the response
 
-  `DAV_Request.php` will create an appropriate instance of 'DAV_Request` based on the HTTP request method (i.e.: an instance of one of `DAV_Request_XXX`, such as DAV_Request_GET, DAV_Request_HEAD, etc.).
+  `DAV_Request.php` will create an appropriate instance of `DAV_Request` based on the HTTP request method (i.e.: an instance of one of `DAV_Request_XXX`, such as `DAV_Request_GET`, `DAV_Request_HEAD`, etc.)
 
 1. Finally, `index.php` will invoke `handleRequest()` on the `DAV_Request_XXX` instance. That instance knows how to interpret the user's request, undestands it and processes it to create the adequate response.
 
@@ -31,4 +31,4 @@ Then, the `handle()` method:
 1. Streams the proper HTTP headers
 1. Streams the body of the HTTP response
   * Possibly making use of the `method_XXX()` of the _resource_, where `XXX` matches the requested HTTP method.
-  * And this `method_XXX()` may look into the _request_ details to decide what kind of answer to give back. For example, the `method_GET()` of a `BeeHub_Directory` always gives an HTML page back. And in case that such an HTML must be the response, there is a view resolver method called `include_view()` in `BeeHub_resource.php` that introspects on the _request_ and delivers the right HTML by finding and delegating to the corresponding `view/beehub_YYY.php`.
+  * And this `method_XXX()` may look into the request details to decide what kind of answer to give back. For example, the `method_GET()` of a `BeeHub_Directory` always gives an HTML page back. And in case that such an HTML must be the response, there is a view resolver method called `include_view()` in `BeeHub_resource.php` that introspects on the request and delivers the right HTML by finding and delegating to the corresponding `view/beehub_YYY.php`.

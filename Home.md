@@ -1,3 +1,7 @@
+## Dependencies:
+
+* Note that this project uses the following WebDAV library: https://github.com/pieterb/webdav-php
+
 ## Mail handling
 The following e-mail aliases have been defined in domain beehub.nl:
 

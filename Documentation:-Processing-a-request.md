@@ -30,4 +30,5 @@ Then, the `handle()` method:
 1. Can access the _resource_ representation
 1. Streams the proper HTTP headers
 1. Streams the body of the HTTP response
-  Possibly making use of the `method_XXX()` of the _resource_, where `XXX` matches the requested HTTP method.
+  * Possibly making use of the `method_XXX()` of the _resource_, where `XXX` matches the requested HTTP method.
+  * And this `method_XXX()` may look into the _request_ details to decide what kind of answer to give back. For example, the `method_GET()` of a `BeeHub_Directory` always gives an HTML page back. And in case that such an HTML must be the response, there is a view resolver method called `include_view()` in `BeeHub_resource.php` that introspects on the _request_ and delivers the right HTML by finding and delegating to the corresponding `view/beehub_YYY.php`.

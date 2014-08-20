@@ -30,3 +30,4 @@ Then, the `handle()` method:
 1. Can access the _resource_ representation
 1. Streams the proper HTTP headers
 1. Streams the body of the HTTP response
+  Possibly making use of the `method_XXX()` of the _resource_, where `XXX` matches the requested HTTP method.

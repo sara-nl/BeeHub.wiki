@@ -9,10 +9,10 @@
 
 * You can **upload a file** with cURL:
   ```shell 
-  curl -n -T /path/to/file https://beehub.nl/path/to/destination
+  curl -n -T /path/to/file https://beehub.nl/path/to/destination/
   ```
 
   To display **information about the upload process**, redirect the standard output to a file:
   ```shell 
-  curl -n -T /path/to/file https://beehub.nl/path/to/destination > /tmp/curl.log
+  curl -n -T /path/to/file https://beehub.nl/path/to/destination/ > /tmp/curl.log
   ```

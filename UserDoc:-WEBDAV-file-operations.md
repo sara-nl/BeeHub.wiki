@@ -5,7 +5,7 @@
    password <your_password>
    ```
 
-  That way you can use `curl` with the `-n` switch to read your credentials from that file.
+  That way you can use `curl` with the `-n` switch (shorthand version of `--netrc`) to read your credentials from that file.
 
 * You can **upload a file** with cURL:
   ```shell 
@@ -16,3 +16,13 @@
   ```shell 
   curl -n -T /path/to/file https://beehub.nl/path/to/destination/ > /tmp/curl.log
   ```
+
+* To view a **directory listing** with cURL:
+```shell
+curl --netrc -i -X PROPFIND https://beehub.nl/home/andera/ --upload-file - -H "Depth: 1" <<EOF
+<?xml version="1.0"?>
+<a:propfind xmlns:a="DAV:">
+<a:prop><a:resourcetype/></a:prop>
+</a:propfind>
+EOF
+```

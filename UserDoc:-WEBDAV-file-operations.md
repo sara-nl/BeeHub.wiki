@@ -14,7 +14,8 @@
 
   To display **information about the upload process**, redirect the standard output to a file:
   ```shell 
-  curl -n -T /path/to/file https://beehub.nl/path/to/destination/ > /tmp/curl.log
+  curl -n -T /path/to/file \
+  https://beehub.nl/path/to/destination/ > /tmp/curl.log
   ```
 
 * To view a **directory listing** with cURL (`NOTE:` what you are doing there is asking for "no property" on every sub-item)

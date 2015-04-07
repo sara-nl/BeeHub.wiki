@@ -25,10 +25,10 @@
   -L https://beehub.nl/path/to/list/
   ```
 
-
   To view the resource type of each sub-item (showing a different syntax):
   ```shell
-  curl --netrc -i -X PROPFIND https://beehub.nl/path/to/list/ --upload-file - -H "Depth: 1" <<EOF
+  curl --netrc -i -X PROPFIND \
+  https://beehub.nl/path/to/list/ --upload-file - -H "Depth: 1" <<EOF
   <?xml version="1.0"?>
   <a:propfind xmlns:a="DAV:">
   <a:prop><a:resourcetype/></a:prop>

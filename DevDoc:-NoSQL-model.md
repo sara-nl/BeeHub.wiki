@@ -1,5 +1,3 @@
-{:toc max_level=3 }
-
 # MongoDB database structure
 
 ## Collection: users
